@@ -13,6 +13,8 @@
 	},
 	"devDependencies": {
 		"@preact/preset-vite": "^2.10.2",
+		"eslint": "^9.39.5",
+		"eslint-config-preact": "^2.0.0",
 		"vite": "^7.0.4"
 	},
 	"eslintConfig": {
