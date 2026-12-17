@@ -1,70 +1,126 @@
 :root {
-	font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-	line-height: 1.5;
-	font-weight: 400;
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
 
-	color: #222;
-	background-color: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-inverse: #ffffff;
 
-	font-synthesis: none;
-	text-rendering: optimizeLegibility;
-	-webkit-font-smoothing: antialiased;
-	-moz-osx-font-smoothing: grayscale;
-	-webkit-text-size-adjust: 100%;
+  --brand-primary: #2563eb;
+  --brand-hover: #1d4ed8;
+
+  --status-success-bg: #dcfce7;
+  --status-success-text: #166534;
+  --status-warning-bg: #fef3c7;
+  --status-warning-text: #92400e;
+  --status-danger-bg: #fee2e2;
+  --status-danger-text: #991b1b;
+
+  --border-default: #cbd5e1;
+  --border-focus: #0e0e0e;
+
+  --cable-blue: #2563eb;
+  --cable-orange: #ea580c;
+  --cable-green: #16a34a;
+  --cable-brown: #78350f;
+  --cable-slate: #64748b;
+  --cable-white: #f8fafc;
+  --cable-red: #dc2626;
+  --cable-black: #0f172a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-	margin: 0;
+  font-family: system-ui, -apple-system, baskerville, serif;
+  line-height: 1.5;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
 }
 
-#app {
-	display: flex;
-	flex-direction: column;
-	min-height: 100vh;
+button,
+input {
+  font: inherit;
 }
 
-header {
-	display: flex;
-	justify-content: flex-end;
-	background-color: #673ab8;
+button {
+  cursor: pointer;
 }
 
-header nav {
-	display: flex;
+/* Kerangka Utama */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-header a {
-	color: #fff;
-	padding: 0.75rem;
-	text-decoration: none;
+.main-content {
+  flex: 1;
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
 }
 
-header a.active {
-	background-color: #0005;
+/* Elemen Bersama */
+.subtitle {
+  color: var(--text-secondary);
 }
 
-header a:hover {
-	background-color: #0008;
+.btn {
+  padding: 0.625rem 1.25rem;
+  border-radius: 6px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  text-align: center;
 }
 
-main {
-	flex: auto;
-	display: flex;
-	align-items: center;
-	max-width: 1280px;
-	margin: 0 auto;
-	text-align: center;
+.btn-primary {
+  background-color: var(--brand-primary);
+  color: var(--text-inverse);
 }
 
-@media (max-width: 639px) {
-	main {
-		margin: 2rem;
-	}
+.btn-primary:hover {
+  background-color: var(--brand-hover);
 }
 
-@media (prefers-color-scheme: dark) {
-	:root {
-		color: #ccc;
-		background-color: #1a1a1a;
-	}
+.btn-secondary {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+  border-color: var(--border-default);
+}
+
+.btn-full {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.buton-danger-outline {
+  background-color: transparent;
+  color : var(--text-primary);
+  border-color: var(--status-danger-bg);
+}
+
+.buton-danger-outline :hover{
+  background-color: var(--status-danger-bg);
+}
+
+:root {
+ 
+  --cable-blue: #2563eb;
+  --cable-orange: #ea580c;
+  --cable-green: #16a34a;
+  --cable-brown: #78350f;
+  --cable-slate: #64748b;
+  --cable-white: #f8fafc;
+  --cable-red: #dc2626;
+  --cable-black: #0f172a;
 }
