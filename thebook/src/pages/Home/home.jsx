@@ -8,22 +8,6 @@ export function Home({ onNavigate }) {
         <p class="subtitle">
           Catat progres tugas, atur jadwal tim, dan pantau tenggat waktu tanpa kerumitan.
         </p>
-        <div class="hero-actions">
-          <button
-            type="button"
-            class="btn btn-primary"
-            onClick={() => onNavigate('register')}
-          >
-            Mulai Sekarang
-          </button>
-          <button
-            type="button"
-            class="btn btn-secondary"
-            onClick={() => onNavigate('login')}
-          >
-            Masuk ke Akun
-          </button>
-        </div>
       </div>
 
       <div class="feature-grid">

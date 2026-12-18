@@ -17,13 +17,6 @@ export function Navbar({ activePage, onNavigate, isAuthenticated, onLogout }) {
             <>
               <button
                 type="button"
-                class={`nav-link ${activePage === 'dashboard' ? 'active' : ''}`}
-                onClick={() => onNavigate('dashboard')}
-              >
-                Ruang Kerja
-              </button>
-              <button
-                type="button"
                 class="nav-link"
                 onClick={onLogout}
               >
@@ -46,13 +39,7 @@ export function Navbar({ activePage, onNavigate, isAuthenticated, onLogout }) {
               >
                 Masuk
               </button>
-              <button
-                type="button"
-                class={`nav-link ${activePage === 'register' ? 'active' : ''}`}
-                onClick={() => onNavigate('register')}
-              >
-                Daftar
-              </button>
+
             </>
           )}
         </nav>
